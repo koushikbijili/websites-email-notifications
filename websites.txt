@@ -1,0 +1,16 @@
+https://google.com=sai
+https://github.com=sai
+https://amazon.com=saisai
+https://example01.com=sai
+https://myntra.com=sai
+https://flipkart.com=saisai
+https://netflix.com=sai
+https://expired.badssl.com=saisai
+https://self-signed.badssl.com=sai
+https://wrong.host.badssl.com=sai
+https://stackoverflow.com=sai
+https://wikipedia.org=sai
+https://httpstat.us/503=sai
+https://httpstat.us/404=sai
+https://thissitedoesnotexist12345.com=sai
+http://facebook.com=sai
