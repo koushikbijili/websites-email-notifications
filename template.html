@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fa;
+            padding: 20px;
+        }
+        .container {
+            max-width: 750px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px #ccc;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th {
+            background: #f2f2f2;
+            padding: 10px;
+            border: 1px solid #ddd;
+        }
+        td {
+            padding: 10px;
+            border: 1px solid #ddd;
+        }
+        .up {
+            background: #e6ffe6;
+            color: green;
+            font-weight: bold;
+        }
+        .down {
+            background: #ffe6e6;
+            color: red;
+            font-weight: bold;
+        }
+        .footer {
+            text-align: center;
+            font-size: 12px;
+            margin-top: 20px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <p>Generated on: __TIMESTAMP__</p>
+
+    <table>
+        <tr>
+            <th>Website</th>
+            <th>Status</th>
+            <th>Production Server</th>
+        </tr>
+
+        __ROWS__
+
+    </table>
+
+    <p class="footer">Automated DevOps Monitoring System</p>
+</div>
+</body>
+</html>
